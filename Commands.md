@@ -51,4 +51,8 @@ db.<table-name>.drop()
 ```
 Delete table
 
-
+### Describe Table
+```
+db.<table-name>.describe()
+```
+View the schema of the table
