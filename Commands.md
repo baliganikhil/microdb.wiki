@@ -1,4 +1,9 @@
-## Commands
+### Exit
+```
+exit
+```
+This command will exit the program and take you back to the prompt. An alias to this is `quit`
+
 
 ### Show DBs
 ```
@@ -56,9 +61,3 @@ Delete table
 db.<table-name>.describe()
 ```
 View the schema of the table
-
-### Exit
-```
-exit
-```
-This command will exit the program and take you back to the prompt. An alias to this is `quit`
